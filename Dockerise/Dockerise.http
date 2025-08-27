@@ -1,0 +1,6 @@
+@Dockerise_HostAddress = http://localhost:5117
+
+GET {{Dockerise_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
